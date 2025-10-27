@@ -1,0 +1,15 @@
+img {
+    object-fit: cover;
+    height: 50px;
+    width: 50px;
+}
+
+.table-container {
+    max-height: 300px;
+    width: 100%;
+    overflow-y: auto;
+    overflow-x: auto;
+    /* border: 1px solid #ccc; */
+    display: inline-block;
+    /* background-color: tomato; */
+}
